@@ -15,3 +15,4 @@ Execution of events takes place in the moment the REST call is completed, the ev
 * [Bind event to response code](Trigger-on-specific-response)
 * [Multiple event execution](Trigger-multiple-events)
 * [Trigger on exception](Trigger-on-exception)
+* [Utilizing the response entity](Event-and-response-entity)
