@@ -7,3 +7,5 @@ It supports:
 * triggering on exceptions
 
 Execution of events takes place in the moment the REST call is completed, the event itself receives the response entity and response HTTP code when invoked. 
+
+[Simple event example](Event_Example)
