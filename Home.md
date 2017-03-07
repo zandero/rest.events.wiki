@@ -13,3 +13,4 @@ Execution of events takes place in the moment the REST call is completed, the ev
 
 * [Simple event example](Simple-event-example)
 * [Bind event to response code](Trigger-on-specific-response)
+* [Multiple event execution](Trigger-multiple-events)
