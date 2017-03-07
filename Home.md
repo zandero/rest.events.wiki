@@ -16,3 +16,4 @@ Execution of events takes place in the moment the REST call is completed, the ev
 * [Multiple event execution](Trigger-multiple-events)
 * [Trigger on exception](Trigger-on-exception)
 * [Utilizing the response entity](Event-and-response-entity)
+* [Synchronous / asynchronous event execution](Synchronous asynchronous event exection)
