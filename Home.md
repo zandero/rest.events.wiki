@@ -10,6 +10,9 @@ It supports:
 
 Execution of events takes place in the moment the REST call is completed, the event itself receives the response entity and response HTTP code when invoked. 
 
+> NOTE: If a REST API is excessively called the event triggering can fill up the underlying thread pool. One should consider where events are appropriate, especially on publicly available REST API's.
+> An attack on a certain API with a RestEvent can significantly impact the REST performance.
+
 
 * [Simple event example](Simple-event-example)
 * [Bind event to response code](Trigger-on-specific-response)
