@@ -1,4 +1,4 @@
-# RestEvent for RestEasy
+# RestEvents for RestEasy
 
 This is a small library that enables triggering of additional events to be executed when a RestEasy REST API is called. It is intended to be used in combination with Guice dependency injection.
 
@@ -38,4 +38,6 @@ bind(RestEventThreadPool.class).to(RestEventThreadPoolImpl.class); // optional f
 * [Multiple event execution](Trigger-multiple-events)
 * [Trigger on exception](Trigger-on-exception)
 * [Utilizing the response entity](Event-and-response-entity)
-* [Synchronous / asynchronous event execution](Synchronous asynchronous event exection)
+* [Synchronous / asynchronous event execution](Synchronous asynchronous event execution)
+* [Guice injected events](Guice injected events)
+
