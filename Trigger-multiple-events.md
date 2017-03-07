@@ -1,5 +1,5 @@
-By using the @RestEvents annotation one can trigger multiple events at once.  
-Simply list all @RestEvent that should be triggered when the REST API is invoked.
+By using the **@RestEvents** annotation one can trigger multiple events at once.  
+Simply list all **@RestEvent** that should be triggered when the REST API is invoked.
 
 ```java
 @GET
