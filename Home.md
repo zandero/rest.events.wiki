@@ -1,1 +1,13 @@
-Welcome to the rest wiki!
+# RestEvent for RestEasy
+
+This is a small library that enables triggering of additional events to be executed when a RestEasy REST API is called. It is intended to be used in combination with Guice dependency injection.
+
+It supports:
+* synchronous and asynchronous event execution
+* Guice injected events 
+* triggering on specific HTTP response codes
+* triggering on exceptions
+
+Execution of events takes place in the moment the REST call is completed, the event itself receives the response entity and response HTTP code when invoked. 
+
+[Simple event example](Event_Example)
