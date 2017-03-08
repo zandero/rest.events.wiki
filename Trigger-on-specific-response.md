@@ -1,5 +1,5 @@
-Event can be triggered only on a specific response code.
-
+### Bind event to a specific response code
+Event can be triggered only on a specific response code.  
 For instance the following **Test404Event** is only triggered when the status code is **404** 
 
 ```java
