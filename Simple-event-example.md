@@ -1,12 +1,11 @@
-# Event example
-
-Prerequisites:
+## Prerequisites:
 * events must implement the `RestEventProcessor` interface
 * event must have a empty public constructor (if not Guice enabled)
 
 Events are bound to the REST API with the `@RestEvent` annotation.  
 If no response code is defined the event will be triggered **on every** request to the given REST API.
 
+### Bind the event to the REST API
 ```java
 @GET
 @Path("/ping")
@@ -18,6 +17,7 @@ public String ping() {
 }
 ```
 
+### Implement the event
 The event must implement the `RestEventProcessor` interface **execute** method.  
 The **execute** method provides two parameters:
 * entity - the entity the REST API produced (the response)
