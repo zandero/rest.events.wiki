@@ -1,11 +1,24 @@
-# Guice injection in events
+Events that are dependent on an Guice injected class must be registered (via multibinding):
 
-Events that are dependent on an Guice injected class must be registered:
+## Simple way 
+Use the helper method to add all your "Guice" events
 
 ```java
 RestFilterModule.addRestEvent(binder(), SimpleGuiceEvent.class);
 ```
 
+## Custom way
+Alternatively you can roll your own Multibinder to bind all Guice events
+
+```java
+Multibinder eventProcessors = Multibinder.newSetBinder(binder, RestEventProcessor.class); 
+eventProcessors.addBinding().to(SimpleGuiceEvent.class);
+eventProcessors.addBinding().to(processor_2);
+..
+eventProcessors.addBinding().to(processor_N);
+```
+
+## Guice event example
 Once the event is registered we can initialize it with an **@Inject** constructor:
 ```java
 public class SimpleGuiceEvent implements RestEventProcessor {
