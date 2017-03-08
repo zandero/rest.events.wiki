@@ -23,7 +23,7 @@ Both conditions must be met (response code and exception) in order to trigger ev
 @RestEvent(description = "Illegal argument exception",
 	processor = TestExceptionEvent.class,
 	exception = IllegalArgumentException.class,
-        response = 406 
+	response = 406 
 )	
 @Produces(MediaType.APPLICATION_JSON)
 public Response throwException(@PathParam("code") int code) throws RestException {
