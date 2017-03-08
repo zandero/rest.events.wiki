@@ -16,6 +16,8 @@ public Response setStatus(@PathParam("email") String email) {
 }
 ```
 
+> **NOTE**: the entity object **must** implement the `Serializable` interface
+
 ```java
 public class SendWelcomeMail implements RestEventProcessor {
 
