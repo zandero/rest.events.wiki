@@ -41,5 +41,5 @@ bind(RestEventThreadPool.class).to(RestEventThreadPoolImpl.class); // optional f
 * [Trigger on exception](Trigger-on-exception)
 * [Utilizing the response entity](Event-and-response-entity)
 * [Synchronous / asynchronous event execution](Synchronous-asynchronous-event-execution)
-* [Guice injected events](Guice injected events)
+* [Guice injected events](Guice-injected-events)
 
