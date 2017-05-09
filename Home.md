@@ -20,7 +20,7 @@ An attack on a certain API with a RestEvent can **significantly impact** the RES
 <dependency>      
       <groupId>com.zandero</groupId>      
       <artifactId>rest</artifactId>      
-      <version>1.0</version>      
+      <version>1.2</version>      
 </dependency>
 ```
 
